@@ -14,17 +14,17 @@ public final class Database {
 
         String url = System.getenv().getOrDefault(
             "DB_URL",
-            "jdbc:mysql://localhost:3306/event_manager?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true"
+            "jdbc:mysql://localhost:3306/event_management?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true"
         );
 
         String user = System.getenv().getOrDefault(
             "DB_USER",
-            "root"
+            "javauser"
         );
 
         String password = System.getenv().getOrDefault(
             "DB_PASSWORD",
-            "Naveen@ms1"
+            "Java@12345"
         );
 
         try {

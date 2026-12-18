@@ -40,6 +40,13 @@
 
         </a>
 
+        <a class="nav-item"
+           href="${pageContext.request.contextPath}/admin/registrations">
+
+            <span>◎</span> Registrations
+
+        </a>
+
         <div class="side-bottom">
 
             <div class="avatar">A</div>
